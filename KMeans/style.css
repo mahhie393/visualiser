@@ -1,0 +1,85 @@
+#base-{uid} {
+  font-family: system-ui;
+  display: inline-block;
+  user-select: none;
+}
+
+#wrapper-{uid} {
+  position: relative;
+  display: inline-block;
+}
+
+#canvas-{uid} {
+  display: block;
+  aspect-ratio: 4/3;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  background: #fafafa;
+}
+
+#container-{uid} {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  white-space: nowrap;
+  box-sizing: border-box;
+}
+
+#container-{uid} button {
+  padding: 4px 11px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: bold;
+  line-height: 1;
+  min-width: 72px;
+  transition: opacity .15s;
+}
+
+#container-{uid} button:disabled {
+  opacity: .35;
+  cursor: default;
+}
+
+#button-reset-{uid} {
+  background: #d9534f;
+  color: #ffffff;
+}
+
+#button-back-{uid} {
+  background: #5bc0de;
+  color: #ffffff;
+}
+
+#button-next-{uid} {
+  background: #5cb85c;
+  color: #ffffff;
+}
+
+#button-play-{uid} {
+  background: #f0ad4e;
+  color: #ffffff;
+}
+
+#display-step-{uid}  {
+  font-size: 12px;
+  font-weight: bold;
+  color: #333333;
+  margin-left: 4px;
+}
+
+#display-speed-{uid} {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  color: #555555;
+  margin-left: 6px;
+}
