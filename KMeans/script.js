@@ -143,7 +143,9 @@ function build(step, centroids, animation = null) {
 
 function update() {
     display.step.innerHTML = `${now < 9 ? '<span style="color:transparent">0</span>' : ''}${now + 1} / ${total}`;
-    [button.back.disabled, button.next.disabled] = [now === 0, now === total - 1];
+    button.back.disabled = now === 0
+    button.next.disabled = now === total - 1;
+    button.play.disabled = now === total - 1 && !playing;
 }
 
 function render() {
@@ -184,7 +186,7 @@ function play() {
 }
 
 function pause() {
-    playing = false; button.play.textContent = '\u25b6 Play'; cancel();
+    playing = false; button.play.textContent = '\u25b6 Play'; cancel(); update();
 }
 
 function animate() {
