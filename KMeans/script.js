@@ -115,7 +115,7 @@ function build(step, centroids, animation = null) {
         } else {
             connect(to);
         }
-    });  // end lines
+    });
     const draw = (px, py, label, ratio = 1) => {
         const colour = label < 0 ? '#cccccc' : palette[label % palette.length];
         const alpha = Math.round(0xbb * ratio).toString(16).padStart(2, '0');
